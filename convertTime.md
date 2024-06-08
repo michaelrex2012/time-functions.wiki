@@ -1,4 +1,3 @@
-# convertTime
 ## Overview
 This basic method can convert time.
 ## Usage Steps
