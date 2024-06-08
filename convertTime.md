@@ -20,3 +20,5 @@ The output will be 3 * 60 or `180`.
 Switch the "hours" and "minutes" and the output is 3 / 60 or `0.05`.
 If both the inputType and outputType are the same the output will be `3`.
 If either inputType and outputType aren't "hours" or "minutes", then the output will be `inputType must be 'minutes' or 'hours'` or `outputType must be 'minutes' or 'hours'` depending of the invalid variable.
+***
+Thanks for reading, hope you enjoy this feature!
