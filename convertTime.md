@@ -2,7 +2,7 @@
 This basic method can convert time.
 ## Usage Steps
 1. Firstly import this method:  
-`from convert-time-bacic import convertTime`
+`from time-functions import convertTime`
 2. Then call the function:  
 `convertTime()`
 3. Inside the function type required variables:  
