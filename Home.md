@@ -2,4 +2,4 @@
 
 ## Features
 ### Methods/functions
-- [convertTime]()
+- [convertTime](https://github.com/michaelrex2012/time-functions/wiki/convertTime)
