@@ -1,4 +1,4 @@
-# Welcome to the convert-time-basic wiki!
+# Welcome to the time-functions wiki!
 
 ## Features
 ### Methods/functions
