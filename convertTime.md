@@ -1,5 +1,5 @@
 ## Overview
-This basic method can convert time.
+This basic method can convert time between minutes and hours.
 ## Usage Steps
 1. Firstly import this method:  
 `from time_functions import convertTime`
